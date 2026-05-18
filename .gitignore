@@ -1,0 +1,7 @@
+# Build artifacts
+build/
+build_tone/
+
+# STM32CubeF4 vendor package -- not part of this repo, install separately
+# (see README).
+STM32CubeF4/
