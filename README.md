@@ -1,6 +1,6 @@
 # STM32F4-Discovery USB Audio Interface
 
-USB Audio Class 1.0 interface for the STM32F4-Discovery board:
+USB Audio Class 1.0 interface for the [STM32F4-Discovery board](https://www.st.com/en/evaluation-tools/stm32f4discovery.html):
 
 - **Speaker out**: 16-bit stereo PCM at 8 / 16 / 22.05 / 32 / 44.1 / 48 / 88.2 / 96 kHz
   through the on-board CS43L22 DAC to the 3.5 mm jack.
